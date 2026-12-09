@@ -120,7 +120,6 @@ Commits across public and private repositories.
 
 ## 🏆 Recognition
 
--   🌐 English: C2 Proficient ([EF SET 76/100](https://cert.efset.org/27G9Ff))
 -   🎖️ LinkedIn Skill Assessment: Ruby on Rails
 -   ⭐ CareerKarma Featured Project of the Week/Month (PlayTogether, RealStateAPI)
 
